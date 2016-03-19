@@ -1,1 +1,1 @@
-Welcome to the IBAnimatable wiki!
+* [How to release a new version](https://github.com/JakeLin/IBAnimatable/wiki/How-to-release-a-new-version)

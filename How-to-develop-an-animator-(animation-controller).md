@@ -35,6 +35,7 @@ To support custom transition animation, we need to develop animator (animation c
 1. Add new switch case(s) in `AnimatorFactory` to support new animation(s).
 
 1. Now, we should be able to see the new animations in the demo app, just tap on "Forgot password". And test it carefully.
+  
   ![]( https://raw.githubusercontent.com/JakeLin/IBAnimatable-Misc/master/IBAnimatable/Transition%20Animations.gif)
 
 1. If you are happy with the animation. Create segue(s) for it. e.g. `PresentFadeSegue` and `PresentFadeInSegue` to support segue for present and dismiss transitions.

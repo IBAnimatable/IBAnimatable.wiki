@@ -18,6 +18,8 @@ In [How to develop an animator (animation controller)](https://github.com/JakeLi
 
 1. No need to create segues since it doesn't support Present/Dismiss transitions.
 
+Example system animators: [SystemCubeAnimator](https://github.com/JakeLin/IBAnimatable/blob/master/IBAnimatable/SystemCubeAnimator.swift) and [SystemFlipAnimator](https://github.com/JakeLin/IBAnimatable/blob/master/IBAnimatable/SystemFlipAnimator.swift)
+
 That's it. 👏
 
 

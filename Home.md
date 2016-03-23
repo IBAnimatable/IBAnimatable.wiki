@@ -1,2 +1,3 @@
 * [How to release a new version](https://github.com/JakeLin/IBAnimatable/wiki/How-to-release-a-new-version)
 * [How to develop an animator (animation controller)](https://github.com/JakeLin/IBAnimatable/wiki/How-to-develop-an-animator-(animation-controller))
+* [How to develop an animator using system built in animation](https://github.com/JakeLin/IBAnimatable/wiki/How-to-develop-an-animator-using-system-built-in-animation)

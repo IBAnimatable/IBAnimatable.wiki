@@ -34,6 +34,14 @@ To support custom transition animation, we need to develop animator (animation c
 
 1. Add new switch case(s) in `AnimatorFactory` to support new animation(s).
 
+1. Add new animation(s) to the demo app in `func generateTransitionTypeData()` in `TransitionTableViewController`.
+
+  ```
+  transitionAnimationsHeaders.append("SystemFlip")
+  transitionAnimations.append(transitionTypeWithDirections(forName: "SystemFlip"))
+  transitionAnimationsHeaders.append("SystemPageCurl")
+  transitionAnimations.append(["SystemPageCurl(Top)", "SystemPageCurl(Bottom)"])
+  ```  
 1. Now, we should be able to see the new animations in the demo app, just tap on "Forgot password". And test it carefully.
   
   ![]( https://raw.githubusercontent.com/JakeLin/IBAnimatable-Misc/master/IBAnimatable/Transition%20Animations.gif)

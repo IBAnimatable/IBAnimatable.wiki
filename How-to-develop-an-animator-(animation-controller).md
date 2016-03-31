@@ -2,6 +2,8 @@ To support custom transition animation, we need to develop animator (animation c
 
 1. Define an animation or a set of animations in `TransitionAnimationType`, e.g. `Fade`, `FadeIn`
 
+1. Add parsing logic in `static func fromString(transitionType: String) -> TransitionAnimationType?` in `TransitionAnimationType` to support the new transition animation type.
+
 1. Create an animator class under "IBAnimatable" -> "animator" -> "transition animator"
 
 1. Name it as `***Animator` like `FadeAnimator`
